@@ -5,12 +5,20 @@ name: Swift
 on:
   push:
     branches: [ main, streaming-extract ]
-    paths-ignore:
-      - '*.md'
+    paths:
+      - 'Package.swift'
+      - 'Package.resolved'
+      - 'Sources/**'
+      - 'Tests/**'
+      - '.github/workflows/swift.yml'
   pull_request:
     branches: [ main, streaming-extract ]
-    paths-ignore:
-      - '*.md'
+    paths:
+      - 'Package.swift'
+      - 'Package.resolved'
+      - 'Sources/**'
+      - 'Tests/**'
+      - '.github/workflows/swift.yml'
   workflow_dispatch:
 
 jobs:
